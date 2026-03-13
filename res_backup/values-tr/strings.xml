@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Game Hub</string>
+
+    <!-- Genel -->
+    <string name="tictactoe">XOX</string>
+    <string name="checkers">Dama</string>
+    <string name="chess">Satranç</string>
+    <!-- XOX Kuralları -->
+    <string name="tictactoe_rules_3x3_title">Nasıl Oynanır? – Klasik (3×3)</string>
+    <string name="tictactoe_rules_3x3_content">1. **Amaç:** 3x3\'lik tahtada yatay, dikey veya çapraz olarak 3 aynı karakteri yan yana getiren ilk oyuncu olmak.\n2. **Hamle:** Oyuncular sırayla X ve O yerleştirir.\n3. **Kazanma:** İlk 3\'lüyü yapan kazanır. Tahta dolarsa kazanan yoksa berabere biter!</string>
+    <string name="tictactoe_rules_6x6_title">Nasıl Oynanır? – Büyük (6×6)</string>
+    <string name="tictactoe_rules_6x6_content">1. **Amaç:** 6x6\'lık tahtada yatay, dikey veya çapraz olarak 4 aynı karakteri yan yana getiren ilk oyuncu olmak.\n2. **Hamle:** Oyuncular sırayla X ve O yerleştirir.\n3. **Kazanma:** İlk 4\'lüyü yapan kazanır. Tahta dolarsa berabere biter!</string>
+
+    <!-- Tahta Boyutu Seçimi -->
+    <string name="select_board_size">Tahta Boyutu Seçin</string>
+    <string name="select_board_size_subtitle">Oyun modunu seçin</string>
+    <string name="mode_3x3_title">Klasik Mod</string>
+    <string name="mode_3x3_desc">3 aynı işaret yan yana → Kazan!</string>
+    <string name="mode_6x6_title">Büyük Mod</string>
+    <string name="mode_6x6_desc">4 aynı işaret yan yana → Kazan!</string>
+
+    <!-- Status mesajları -->
+    <string name="status_x_turn">Sıra X\'te</string>
+    <string name="status_o_turn">Sıra O\'da</string>
+    <string name="msg_draw">Berabere!</string>
+    <string name="msg_wins">Kazanan: %1$s!</string>
+
+    <!-- Buton metinleri -->
+    <string name="btn_reset">Sıfırla</string>
+    <string name="btn_settings">Ayarlar</string>
+
+    <!-- Score ekranı -->
+    <string name="label_score">Skor: </string>
+    <string name="label_high_score">Yüksek Skor: </string>
+    <string name="toast_new_high_score">🎉 Yeni Yüksek Skor!</string>
+
+    <!-- Zorluk seviyeleri -->
+    <string name="level_easy">Kolay</string>
+    <string name="level_medium">Orta</string>
+    <string name="level_hard">Zor</string>
+    <string name="level_200_elo">Acemi (200)</string>
+    <string name="level_600_elo">Başlangıç (600)</string>
+    <string name="level_1000_elo">Orta (1000)</string>
+    <string name="level_1400_elo">İleri (1400)</string>
+    <string name="level_1800_elo">Uzman (1800)</string>
+
+    <!-- Mode seçim dialog -->
+    <string name="mode_pvp">Oyuncuya Karşı</string>
+    <string name="mode_pvb">Bota Karşı</string>
+    <string name="select_mode">Mod Seçin</string>
+    <string name="select_difficulty">Zorluk Seçin</string>
+    <string name="btn_next">İleri</string>
+    <string name="btn_back">Geri</string>
+    <string name="btn_start">Başla</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="tap_to_start">BAŞLAMAK İÇİN DOKUN</string>
+
+    <!-- Checkers -->
+    <string name="title_checkers">Dama</string>
+    <string name="turn_white">Sıra Beyazda</string>
+    <string name="turn_black">Sıra Siyahta</string>
+    <string name="rules_title">Nasıl Oynanır?</string>
+    <string name="rules_content">1. **Hareket:** Normal taşlar ileri, sağa veya sola 1 kare gider (Geri veya çapraz gidemez).\n2. **Yeme:** Rakip taşın üzerinden atlanarak yenir. Taş yemek ZORUNLUDUR.\n3. **Maksimum Yeme:** Eğer birden fazla yöne yeme ihtimali varsa, en çok taş yiyebileceğiniz yolu seçmek ZORUNLUDUR.\n4. **Dama Olma:** Karşı tarafın son satırına ulaşan taş "Dama" olur.\n5. **Dama Hareketi:** Dama, yatay ve dikey olarak istediği kadar boş kare uçabilir ve uzaktan taş yiyebilir.</string>
+    <string name="btn_got_it">Anladım!</string>
+    <string name="btn_main_menu">Ana Menü</string>
+    <string name="btn_play_again">Tekrar Oyna</string>
+    <string name="winner_white">Beyaz Kazandı! 🎉</string>
+    <string name="winner_black">Siyah Kazandı! 🎉</string>
+
+    <!-- Chess -->
+    <string name="title_chess">Satranç</string>
+    <string name="chess_black_wins_checkmate">Siyah Kazandı! (Şah Mat)</string>
+    <string name="chess_white_wins_checkmate">Beyaz Kazandı! (Şah Mat)</string>
+    <string name="chess_draw_stalemate">Berabere (Pat)</string>
+    <string name="chess_game_over">Oyun Bitti</string>
+    <string name="bot_thinking">Bot düşünüyor...</string>
+</resources>

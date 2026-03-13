@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#0F3460</color>
+    <color name="purple_500">#E94560</color>
+    <color name="purple_700">#16213E</color>
+    <color name="crem_200">#FFFDE7</color>
+    <color name="crem_700">#FFF3E0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_start">#1A1A2E</color>
+    <color name="bg_end">#16213E</color>
+    <color name="cell_bg">#0F3460</color>
+    <color name="grid_gray">#9E9E9E</color>
+    <color name="text_primary">#E94560</color>
+    <color name="accent_gold">#FFD700</color>
+    
+    <!-- Game Colors -->
+    <color name="color_x">#FF3B30</color> <!-- Neon Red -->
+    <color name="color_o">#007AFF</color> <!-- Neon Blue -->
+    <!-- Chess Colors -->
+    <color name="chess_light">#EEEED2</color>
+    <color name="chess_dark">#769656</color>
+
+    <color name="ic_launcher_background">#1A1A2E</color>
+</resources>

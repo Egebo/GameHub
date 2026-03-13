@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Game Hub</string>
+
+    <!-- Genel -->
+    <string name="tictactoe">Tic-Tac-Toe</string>
+    <string name="checkers">Checkers</string>
+    <string name="chess">Chess</string>
+    <!-- TicTacToe Rules -->
+    <string name="tictactoe_rules_3x3_title">How to Play XOX – Classic (3×3)</string>
+    <string name="tictactoe_rules_3x3_content">1. **Goal:** Be the first player to get 3 of your marks in a row (horizontally, vertically, or diagonally).\n2. **Play:** Players take turns placing X and O on the 3x3 board.\n3. **Win:** The first one to align 3 marks wins. If the board fills up with no winner, it\'s a draw!</string>
+    <string name="tictactoe_rules_6x6_title">How to Play XOX – Extended (6×6)</string>
+    <string name="tictactoe_rules_6x6_content">1. **Goal:** Be the first player to get 4 of your marks in a row (horizontally, vertically, or diagonally).\n2. **Play:** Players take turns placing X and O on the 6x6 board.\n3. **Win:** The first one to align 4 marks wins. If the board fills up, it\'s a draw!</string>
+
+    <!-- Board Size Selection -->
+    <string name="select_board_size">Select Board Size</string>
+    <string name="select_board_size_subtitle">Choose your game mode</string>
+    <string name="mode_3x3_title">Classic Mode</string>
+    <string name="mode_3x3_desc">3 in a row to win</string>
+    <string name="mode_6x6_title">Extended Mode</string>
+    <string name="mode_6x6_desc">4 in a row to win</string>
+
+    <!-- Status mesajları -->
+    <string name="status_x_turn">Player X\'s Turn</string>
+    <string name="status_o_turn">Player O\'s Turn</string>
+    <string name="msg_draw">It\'s a Draw!</string>
+    <string name="msg_wins">Player %1$s Wins!</string>
+
+    <!-- Buton metinleri -->
+    <string name="btn_reset">Reset</string>
+    <string name="btn_settings">Settings</string>
+
+    <!-- Score ekranı -->
+    <string name="label_score">Score: </string>
+    <string name="label_high_score">High Score: </string>
+    <string name="toast_new_high_score">🎉 New High Score!</string>
+
+    <!-- Zorluk seviyeleri -->
+    <string name="level_easy">Easy</string>
+    <string name="level_medium">Medium</string>
+    <string name="level_hard">Hard</string>
+    <string name="level_200_elo">Newbie (200)</string>
+    <string name="level_600_elo">Beginner (600)</string>
+    <string name="level_1000_elo">Intermediate (1000)</string>
+    <string name="level_1400_elo">Advanced (1400)</string>
+    <string name="level_1800_elo">Expert (1800)</string>
+
+    <!-- Mode seçim dialog -->
+    <string name="mode_pvp">Player vs Player</string>
+    <string name="mode_pvb">Player vs Bot</string>
+    <string name="select_mode">Select Mode</string>
+    <string name="select_difficulty">Select Difficulty</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="tap_to_start">TAP TO START</string>
+
+    <!-- Checkers -->
+    <string name="title_checkers">Checkers</string>
+    <string name="turn_white">White\'s Turn</string>
+    <string name="turn_black">Black\'s Turn</string>
+    <string name="rules_title">How to Play</string>
+    <string name="rules_content">1. **Movement:** Normal pieces move straight forward, left, or right 1 square (No backwards or diagonal moves).\n2. **Capturing:** You capture by jumping over an opponent\'s piece. Capturing is MANDATORY.\n3. **Max Captures:** If multiple capture paths are available, you MUST choose the path that captures the most pieces.\n4. **King (Dama):** A piece becomes a "King" when it reaches the opponent\'s last row.\n5. **King Movement:** Kings can fly vertically and horizontally across empty squares and capture from a distance.</string>
+    <string name="btn_got_it">Got it!</string>
+    <string name="btn_main_menu">Main Menu</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="winner_white">White Wins! 🎉</string>
+    <string name="winner_black">Black Wins! 🎉</string>
+
+    <!-- Chess -->
+    <string name="title_chess">Chess</string>
+    <string name="chess_white_turn">White\'s Turn</string>
+    <string name="chess_black_turn">Black\'s Turn</string>
+    <string name="chess_black_wins_checkmate">Black Wins! (Checkmate)</string>
+    <string name="chess_white_wins_checkmate">White Wins! (Checkmate)</string>
+    <string name="chess_draw_stalemate">Draw (Stalemate)</string>
+    <string name="chess_game_over">Game Over</string>
+    <string name="bot_thinking">Bot is thinking...</string>
+
+    <!-- Pawn Promotion -->
+    <string name="promote_pawn">Promote Pawn</string>
+    <string name="queen">Queen</string>
+    <string name="rook">Rook</string>
+    <string name="bishop">Bishop</string>
+    <string name="knight">Knight</string>
+    
+    <!-- AdMob IDs -->
+    <string name="admob_app_id">ca-app-pub-8749292842037112~8483574068</string>
+    <string name="admob_banner_id">ca-app-pub-8749292842037112/9386851378</string>
+    <string name="admob_interstitial_id">ca-app-pub-8749292842037112/6707457963</string>
+    <string name="admob_app_open_id">ca-app-pub-8749292842037112/5419686200</string>
+    <string name="admob_native_id">ca-app-pub-8749292842037112/2530198362</string>
+    <string name="admob_rewarded_id">ca-app-pub-8749292842037112/6760688035</string>
+</resources>

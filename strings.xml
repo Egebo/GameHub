@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Game Hub</string>
+
+    <!-- Project Features & Descriptions used for Showcase -->
+    <string name="tictactoe">Tic-Tac-Toe</string>
+    <string name="checkers">Checkers</string>
+    <string name="chess">Chess</string>
+    
+    <!-- Redacted IDs for Showcase -->
+    <string name="admob_app_id">ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx</string>
+    <string name="admob_banner_id">ca-app-pub-xxxxxxxxxxxxxxxx/xxxxxxxxxx</string>
+    <string name="admob_interstitial_id">ca-app-pub-xxxxxxxxxxxxxxxx/xxxxxxxxxx</string>
+
+    <!-- UI Strings remain to show localization work -->
+    <string name="status_x_turn">Player X\'s Turn</string>
+    <string name="status_o_turn">Player O\'s Turn</string>
+    <string name="level_hard">Hard (Expert AI)</string>
+    <string name="bot_thinking">Bot is thinking...</string>
+</resources>
